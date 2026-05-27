@@ -1,0 +1,18 @@
+PARK_SPACING = 3.0
+SPOT_Y = 8.0
+LANE_Y = 7.773434801602117
+START_DX = 1.0682138130807186
+START_MIN_RADIUS = 1.0
+START_MAX_RADIUS = 2.0
+FIELD_MIN = 0.6
+FIELD_MAX = 10.4
+
+SPOT_COORDINATES = [
+    (0, 2.0, SPOT_Y),
+    (1, 5.0, SPOT_Y),
+    (2, 8.0, SPOT_Y),
+]
+
+
+def parking_start_xy(spot_x):
+    return float(spot_x) + START_DX, LANE_Y

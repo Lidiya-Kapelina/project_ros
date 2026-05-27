@@ -1,0 +1,6 @@
+float64 turtle_x
+float64 turtle_y
+---
+parking_interfaces/ParkingSpot nearest
+float64 distance
+bool success
